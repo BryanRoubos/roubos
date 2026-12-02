@@ -3,9 +3,19 @@ import Link from "next/link";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Engineering & AI Infrastructure",
-  description: "Backend engineering for HU Utrecht's internal AI platform, supporting students, lecturers and research groups using shared GPU infrastructure.",
+  title: "AI Engineer & Backend Developer",
+  description: "Bryan Roubos, Software Engineering student at HU Utrecht. Explore Go backend engineering, model integration and streaming APIs for the AI Infrastructure Cluster.",
   alternates: { canonical: "/engineering" },
+  openGraph: {
+    title: "AI Engineer & Backend Developer | Bryan Roubos",
+    description: "Go backend services, model integration and streaming APIs for HU Utrecht's AI Infrastructure Cluster. Explore my engineering work and technical case study.",
+    url: "/engineering",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AI Engineer & Backend Developer | Bryan Roubos",
+    description: "Go backend services, model integration and streaming APIs for HU Utrecht's AI Infrastructure Cluster.",
+  },
 };
 
 export default function Engineering() {
@@ -14,11 +24,12 @@ export default function Engineering() {
       <section className="engineering-hero" aria-labelledby="engineering-title">
         <div className="shell engineering-hero-inner">
           <div className="engineering-hero-main">
-            <span className="eyebrow">01 / ENGINEERING &amp; AI INFRASTRUCTURE</span>
-            <h1 id="engineering-title">Backend systems.<br /><em>AI infrastructure.</em></h1>
-            <p>I&apos;m a Software Engineering student who wants to know what happens behind the interface. I work on backend development and explore how software, infrastructure and AI systems fit together.</p>
+            <span className="eyebrow">01 / AI ENGINEERING &amp; SYSTEMS</span>
+            <h1 id="engineering-title">AI engineering.<br /><em>Reliable systems.</em></h1>
+            <p>{site.headline}</p>
+            <p>Through Tandem-IT, I build the backend behavior behind AI applications: model integration, streaming responses and conversation management for HU Utrecht&apos;s AI Infrastructure Cluster.</p>
             <div className="engineering-hero-actions">
-              <Link className="reference-primary" href="#projects">EXPLORE THE WORK</Link>
+              <Link className="reference-primary" href="/engineering/ai-cluster">READ THE AI CLUSTER CASE STUDY</Link>
               <a className="text-link" href={site.github} target="_blank" rel="noopener noreferrer">View GitHub</a>
             </div>
           </div>
@@ -42,14 +53,16 @@ export default function Engineering() {
           <div>
             <span className="eyebrow">02 / CURRENT ENGINEERING WORK</span>
             <h2 id="engineering-project-title">Inside the AI<br /><em>Infrastructure Cluster.</em></h2>
-            <p className="engineering-feature-note">Go / Kubernetes / WebSockets / APIs</p>
+            <p className="engineering-feature-note">Go / Ollama / SSE / Kubernetes</p>
           </div>
           <div className="prose engineering-feature-copy">
             <p className="engineering-lead">AI computing should be available beyond a single lab or project.</p>
             <p>HU Utrecht&apos;s AI Infrastructure Cluster is an internal platform intended for students, lecturers, research groups and entire study programs to run and train AI models using shared GPU infrastructure.</p>
-            <p>Through Tandem-IT, I contribute to its backend services and integrations, working with Go, Kubernetes and APIs.</p>
-            <p className="engineering-question">I&apos;m also investigating how language-model services can connect to the platform through a clear backend API.</p>
-            <p className="engineering-project-status">This is ongoing team work, not a finished standalone product. I&apos;ll publish a deeper technical case study when there is a result I can demonstrate properly.</p>
+            <p>My contributions include the Go chat backend: streaming Ollama responses to the browser, managing conversations, and cancelling model requests without losing the text already received.</p>
+            <p className="engineering-question">The engineering challenge is keeping the application predictable when a model starts slowly, a user cancels, or shared inference capacity is full.</p>
+            <p>I implemented context budgeting, model request limits and stable conversation pagination to handle those conditions. The case study explains the request flow, the tradeoffs and the next steps toward wider use.</p>
+            <div className="engineering-hero-actions"><Link className="reference-primary" href="/engineering/ai-cluster">EXPLORE THE TECHNICAL CASE STUDY</Link></div>
+            <p className="engineering-project-status">Ongoing team project. The chat backend is implemented; university deployment and wider rollout remain separate milestones.</p>
           </div>
         </div>
       </section>
@@ -72,7 +85,7 @@ export default function Engineering() {
           <div><span className="eyebrow">04 / TOOLKIT &amp; DIRECTION</span><h2>Practical tools.<br /><em>Deeper questions.</em></h2></div>
           <div className="prose">
             <div className="engineering-skill-group"><h3>Engineering</h3><p>Backend development with Go, APIs, Kubernetes and related tooling. Earlier projects involved TypeScript, Node.js, SQL and Python.</p></div>
-            <div className="engineering-skill-group"><h3>Where I want to go</h3><p>Deeper into distributed systems, model-serving infrastructure and the engineering behind practical AI applications.</p></div>
+            <div className="engineering-skill-group"><h3>Where I want to go</h3><p>Deeper into model integration, retrieval, evaluation and the engineering behind reliable AI applications.</p></div>
           </div>
         </div>
       </section>
