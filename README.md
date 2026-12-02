@@ -2,16 +2,21 @@
 
 Official website: https://bryanroubos.com
 
-An AI engineering focused portfolio, with an integrated public home for the original fantasy novel **Where the Light Falls**.
+**Software Engineering Student @ HU Utrecht | AI Engineer & Backend Developer (Python, Go, Kubernetes)**
+
+A portfolio of AI engineering and backend development, with an integrated public home for the original fantasy novel **Where the Light Falls**.
 
 ## About
 
-Bryan Roubos is a Software Engineering student at HU Utrecht and backend intern at Tandem-IT, aspiring to grow into AI engineering. The portfolio presents backend development with Go, Kubernetes, WebSockets and APIs for HU Utrecht's AI Infrastructure Cluster, research and design for an LLM chat interface, and original storytelling developed through prose, visual worldbuilding, 3D models, cinematics, and small interactive experiments.
+Through Tandem-IT, Bryan contributes to HU Utrecht's AI Infrastructure Cluster. His backend work includes Go services for Ollama integration, streaming chat, conversation storage, cancellation, context budgeting and model request limits. The AI Cluster case study explains his contributions and engineering decisions, with a clear distinction between implemented behavior and deployment milestones.
+
+The portfolio also includes original storytelling developed through prose, visual worldbuilding, 3D models, cinematics, and small interactive experiments.
 
 ## Pages
 
 - `/` - Introduction, Engineering and Where the Light Falls
 - `/engineering` - AI engineering direction, AI Infrastructure Cluster work, and selected experience
+- `/engineering/ai-cluster` - Technical case study of Bryan's chat backend contributions, architecture, tradeoffs, verification and project status
 - `/where-the-light-falls` - Story overview and creative process
 - `/where-the-light-falls/world` - Illustrated canyon city atlas
 - `/where-the-light-falls/characters` - All five publicly introduced characters

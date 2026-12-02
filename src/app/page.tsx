@@ -16,8 +16,9 @@ export default function Home() {
           <div className="reference-hero-copy">
             <div className="reference-overline"><span>BRYAN ROUBOS</span><i /></div>
             <h1 id="reference-headline">I build systems.<br /><em>And worlds.</em></h1>
-            <p className="reference-deck">AI engineering. Reliable systems.<br />{" "}A world of my own.</p>
-            <p className="reference-intro">I study Software Engineering at HU Utrecht and help build the backend of an internal platform for running and training AI models. Outside code, I write <em>Where the Light Falls</em>, an original fantasy novel.</p>
+            <p className="reference-deck">AI Engineer &amp; Backend Developer</p>
+            <p className="reference-positioning">Software Engineering Student @ HU Utrecht<br />Python, Go, Kubernetes</p>
+            <p className="reference-intro">Through Tandem-IT, I build Go backend services for HU Utrecht&apos;s AI Infrastructure Cluster. My work connects language models to streaming chat APIs, with conversation state, cancellation and context limits. Outside code, I write <em>Where the Light Falls</em>, an original fantasy novel.</p>
             <div className="reference-hero-actions">
               <Link href="/engineering" className="reference-primary">EXPLORE ENGINEERING</Link>
               <Link className="reference-secondary" href="/where-the-light-falls">ENTER WHERE THE LIGHT FALLS</Link>
@@ -35,7 +36,7 @@ export default function Home() {
             <div className="reference-card-copy">
               <span className="reference-card-category">AI / SYSTEMS / ENGINEERING</span>
               <h3>AI Engineering &amp;<br />Systems</h3>
-              <p>Helping build shared AI infrastructure for students, lecturers, research groups and study programs at HU Utrecht, alongside experience with Groupvibe and WebSneller.</p>
+              <p>Model integration, streaming APIs and backend systems for HU Utrecht&apos;s AI Infrastructure Cluster. Explore the decisions behind my work.</p>
               <span className="reference-card-action">EXPLORE ENGINEERING</span>
             </div>
           </Link>
@@ -55,9 +56,9 @@ export default function Home() {
       <section className="portfolio-now shell" aria-labelledby="portfolio-now-title">
         <span className="reference-section-index">01 / ENGINEERING FOCUS</span>
         <div>
-          <h2 id="portfolio-now-title">The systems <em>beneath the surface.</em></h2>
-          <p>I want to understand what happens beyond the interface: how services communicate, how infrastructure supports applications, and how those systems behave when things go wrong. That curiosity is what draws me toward AI engineering, from model integration to reliable AI applications.</p>
-          <Link href="/engineering" className="portfolio-inline-link">MORE ABOUT MY ENGINEERING WORK</Link>
+          <h2 id="portfolio-now-title">The engineering <em>behind the answer.</em></h2>
+          <p>A useful AI application needs more than a model response. I work on the backend behavior around it: keeping conversations coherent, stopping requests when users cancel, and handling the limits of shared model infrastructure.</p>
+          <Link href="/engineering/ai-cluster" className="portfolio-inline-link">READ THE AI CLUSTER CASE STUDY</Link>
         </div>
       </section>
 

@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
     { path: "", priority: 1 },
     { path: "/engineering", priority: 0.9 },
+    { path: "/engineering/ai-cluster", priority: 0.9 },
     { path: "/where-the-light-falls", priority: 0.9 },
     { path: "/where-the-light-falls/world", priority: 0.7 },
     { path: "/where-the-light-falls/characters", priority: 0.7 },

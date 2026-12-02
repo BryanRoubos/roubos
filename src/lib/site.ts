@@ -1,7 +1,8 @@
 export const site = {
  name: "Bryan Roubos",
- title: "Bryan Roubos | Software Engineering & AI Infrastructure",
- description: "Bryan Roubos works on backend development and AI infrastructure and is the creator of the original fantasy novel Where the Light Falls.",
+ headline: "Software Engineering Student @ HU Utrecht | AI Engineer & Backend Developer (Python, Go, Kubernetes)",
+ title: "Bryan Roubos | AI Engineer & Backend Developer",
+ description: "Software Engineering student at HU Utrecht. AI Engineer & Backend Developer working with Python, Go and Kubernetes, with hands-on model integration and streaming API experience.",
  url: "https://bryanroubos.com",
  email: "roubos@proton.me",
  github: "https://github.com/BryanRoubos",
